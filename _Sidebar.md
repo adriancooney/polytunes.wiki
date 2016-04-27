@@ -1,2 +1,2 @@
-[Drivers](/Drivers)
-* [Spotify](/Spotify-Driver)
+[Drivers](Drivers)
+* [Spotify](Spotify-Driver)
