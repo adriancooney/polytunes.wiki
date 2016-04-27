@@ -33,3 +33,4 @@ Each driver also has various command line options available to configure Polytun
 
 ## Available Drivers
 * [Spotify Driver](Spotify-Driver)
+* [Apple Music](Apple-Driver)
