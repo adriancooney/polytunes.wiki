@@ -30,3 +30,6 @@ Each driver also has various command line options available to configure Polytun
         -> Winter (68 tracks).
         -> Chill (2 tracks).
         -> Electronic (302 tracks).
+
+## Available Drivers
+* [Spotify Driver](Spotify-Driver)
