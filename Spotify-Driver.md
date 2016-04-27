@@ -11,11 +11,11 @@ To configure the Spotify driver, we have three required variables:
 ### Client ID and Secret
 To get the client ID and secret, navigate to the [Spotify developers portal](https://developer.spotify.com/my-applications/#!/applications) and create a new application. 
 
-![](https://dl.dropboxusercontent.com/content_link/Q4e4vfSH8BDphhquyixozz3lPaoXuDIkhcny6EOEt8e3G2ucrn9OTZfpx9BKmjBh/file)
+![](http://i.imgur.com/aYS2e8G.png)
 
 Next, we need to add a URL for the OAuth to talk to. Essentially what were doing here is [Spotify's OAuth Flow](https://developer.spotify.com/web-api/authorization-guide/) without a server. Since we're only doing this once, we can use [RequestB.in](http://requestb.in). Create a new bin and get it's URL (without the `?inspect` suffix!). We add this as a valid Redirect URI in the application:
 
-![](https://dl.dropboxusercontent.com/content_link/kyp54df9eKwMmISaX6b9ClrNnaQHrKLSs545uUIYAagx2JcpGkAkfbesH6iyVsgH/file)
+![](http://i.imgur.com/IWMSqw0.png)
 
 This tells the Spotify API to post the `code` required for OAuth to the bin where we can grab it later. Now, we need to begin the OAuth flow. For this tutorial, we'll use [HTTPie](httpie.org/) but you can use Curl or any tool you'd like. Better yet, build something that polytunes can do to automate this! First off, we need to visit the following URL in the browser. Fill in your CLIENT_ID and REQUEST_BIN_URL in the URL.
 
