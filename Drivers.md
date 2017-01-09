@@ -32,5 +32,5 @@ Each driver also has various command line options available to configure Polytun
         -> Electronic (302 tracks).
 
 ## Available Drivers
-* [Spotify Driver](Spotify-Driver)
+* [Spotify](Spotify-Driver)
 * [Apple Music](Apple-Driver)
